@@ -1,0 +1,18 @@
+{
+  "name": "jwt",
+  "version": "1.0.0",
+  "description": "JWT tools",
+  "private": true,
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^24.12.4",
+    "typescript": "~6.0.3"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
